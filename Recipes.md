@@ -4,8 +4,8 @@ Just some recipe planning.
 
 Aspects - ?
 
-* aspect one
-* aspect two
+* aspect one, quantity
+* aspect two, quantity
 * etc.
 
 Recipe -
